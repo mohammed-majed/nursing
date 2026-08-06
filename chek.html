@@ -1,0 +1,974 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الموسوعة الإكلينيكية الشاملة لتمريض الباطنة والجراحة</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Cairo", sans-serif;
+      }
+      .card-hover:hover {
+        transform: translateY(-3px);
+        transition: all 0.3s ease;
+      }
+    </style>
+  </head>
+  <body class="bg-slate-50 text-slate-900 leading-relaxed">
+    <!-- رأس الصفحة -->
+    <header
+      class="bg-slate-900 text-white shadow-xl sticky top-0 z-50 border-b-4 border-indigo-600"
+    >
+      <div
+        class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center gap-4"
+      >
+        <h1 class="text-xl md:text-2xl font-extrabold flex items-center gap-2">
+          🩺 الموسوعة الإكلينيكية والتمريضية المتكاملة
+        </h1>
+        <!-- عنصر تفاعلي بلغة JavaScript (بحث فوري داخل الأقسام) -->
+        <div class="w-full md:w-auto">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="ابحث عن مرض أو اضطراب..."
+            class="px-4 py-2 rounded-lg bg-slate-800 text-white border border-slate-700 focus:outline-none focus:border-indigo-500 text-sm w-full md:w-72"
+          />
+        </div>
+      </div>
+    </header>
+
+    <!-- قسم مقدمة الموسوعة -->
+    <section
+      class="bg-gradient-to-r from-slate-900 via-indigo-950 to-blue-950 text-white py-16 px-4 text-center"
+    >
+      <div class="container mx-auto max-w-4xl">
+        <h2 class="text-3xl md:text-4xl font-extrabold mb-4">
+          الدليل الإكلينيكي الشامل (16 قسماً رئيسياً)
+        </h2>
+        <p class="text-slate-300 text-base md:text-lg">
+          دليل تفاعلي مترجم بالكامل يضم التعريفات، الفيزيولوجيا المرضية،
+          التشخيص، العلاج، العمليات، والتدخلات التمريضية.
+        </p>
+      </div>
+    </section>
+
+    <!-- قسم جدول مسار رعاية المريض (من الدخول وحتى الخروج) -->
+    <section class="container mx-auto px-4 -mt-8 relative z-20 max-w-6xl mb-16">
+      <div
+        class="bg-white rounded-2xl shadow-2xl p-6 md:p-8 border border-slate-200"
+      >
+        <div class="text-center mb-8">
+          <span
+            class="bg-indigo-100 text-indigo-800 text-xs font-bold px-3 py-1 rounded-full"
+            >مسار المريض الإكلينيكي</span
+          >
+          <h3 class="text-2xl font-extrabold text-slate-900 mt-2">
+            رحلة المريض من الدخول حتى الخروج من المستشفى
+          </h3>
+          <p class="text-slate-500 text-sm mt-1">
+            اضغط على أي مرحلة لعرض التفاصيل والإجراءات التمريضية الخاصة بها:
+          </p>
+        </div>
+
+        <!-- أزرار المراحل (JavaScript Interactive Timeline Navigation) -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
+          <button
+            onclick="showStage('admission')"
+            id="btn-admission"
+            class="stage-btn p-3 rounded-xl text-sm font-bold bg-indigo-600 text-white transition shadow"
+          >
+            1. مرحلة الاستقبال والدخول
+          </button>
+          <button
+            onclick="showStage('preop')"
+            id="btn-preop"
+            class="stage-btn p-3 rounded-xl text-sm font-bold bg-slate-100 text-slate-700 transition hover:bg-slate-200"
+          >
+            2. التحضير قبل الجراحة
+          </button>
+          <button
+            onclick="showStage('intraop')"
+            id="btn-intraop"
+            class="stage-btn p-3 rounded-xl text-sm font-bold bg-slate-100 text-slate-700 transition hover:bg-slate-200"
+          >
+            3. العمليات الجراحية والتعافي
+          </button>
+          <button
+            onclick="showStage('discharge')"
+            id="btn-discharge"
+            class="stage-btn p-3 rounded-xl text-sm font-bold bg-slate-100 text-slate-700 transition hover:bg-slate-200"
+          >
+            4. الرعاية والخروج
+          </button>
+        </div>
+
+        <!-- محتوى المراحل (يتم تبديله ديناميكياً عبر الجافا سكريبت) -->
+        <div
+          id="stage-content"
+          class="bg-indigo-50 p-6 rounded-xl border border-indigo-100 transition-all duration-300"
+        >
+          <h4 class="text-lg font-bold text-indigo-900 mb-2">
+            1. مرحلة الاستقبال والدخول (Admission & Assessment)
+          </h4>
+          <p class="text-slate-700 text-sm mb-3">
+            استقبال المريض بالقسم الداخلي أو الطوارئ، تقييم العلامات الحيوية،
+            أخذ التاريخ المرضي الشامل، فتح الملف الطبي، وتقييم درجة الألم ومخاطر
+            السقوط.
+          </p>
+          <div
+            class="text-xs font-semibold text-indigo-700 bg-white p-3 rounded border border-indigo-200"
+          >
+            💡 الإجراء التمريضي: قياس العلامات الحيوية الأساسية، تركيب خط وريدي
+            (IV Line)، وتقييم حالة وعي المريض.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- حاوية المحتوى الرئيسي (الأقسام الـ 16 مترجمة بالكامل) -->
+    <main
+      class="container mx-auto px-4 py-4 space-y-12 max-w-6xl"
+      id="sectionsContainer"
+    >
+      <!-- 1. اضطرابات الدم -->
+      <section
+        class="section-item bg-white rounded-2xl shadow-xl p-6 md:p-8 border-r-8 border-red-700 card-hover"
+        data-title="اضطرابات الدم الدموي فقر الدم النزيف"
+      >
+        <h3 class="text-2xl font-bold text-slate-900 mb-2">
+          1. اضطرابات الدم (Hematologic Disorders)
+        </h3>
+        <div class="space-y-4 text-sm text-slate-700">
+          <div class="bg-slate-50 p-4 rounded-xl border">
+            <h4 class="font-bold text-red-900 mb-1">
+              التعريف والآلية المرضية (Definition & Pathophysiology):
+            </h4>
+            <p>
+              الأمراض التي تصيب مكونات الدم (كريات الدم الحمراء، البيضاء،
+              الصفائح، وعوامل التجلث) نتيجة قصور في نخاع العظم أو التدمير المفرط
+              لخلايا الدم.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 gap-4">
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-red-900 mb-1">التشخيص (Diagnosis):</h4>
+              <p>
+                صورة الدم الكاملة (CBC)، بذل نخاع العظم، واختبارات التجلث (PT,
+                PTT, INR).
+              </p>
+            </div>
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-red-900 mb-1">
+                العلاج والعمليات (Management & Procedures):
+              </h4>
+              <p>
+                نقل الدم ومشتقاته، العلاج الكيميائي، زراعة نخاع العظم، واستئصال
+                الطحال.
+              </p>
+            </div>
+          </div>
+          <div class="bg-red-50 p-4 rounded-xl border border-red-200">
+            <h4 class="font-bold text-red-900 mb-1">
+              الرعاية التمريضية والتثقيف (Nursing Interventions & Education):
+            </h4>
+            <p>
+              احتياطات النزيف (استخدام فرشاة أسنان ناعمة، تجنب الحقن العضلي)،
+              احتياطات الوقاية من العدوى للمرضى ناقصي المناعة، والمراقبة
+              المستمرة لعلامات النزيف أو الحمى.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. اضطرابات الغدد جارات الدرقية -->
+      <section
+        class="section-item bg-white rounded-2xl shadow-xl p-6 md:p-8 border-r-8 border-purple-700 card-hover"
+        data-title="الغدد جارات الدرقية الكالسيوم الفوسفور"
+      >
+        <h3 class="text-2xl font-bold text-slate-900 mb-2">
+          2. اضطرابات الغدد جارات الدرقية (Disorders of the Parathyroid Glands)
+        </h3>
+        <div class="space-y-4 text-sm text-slate-700">
+          <div class="bg-slate-50 p-4 rounded-xl border">
+            <h4 class="font-bold text-purple-900 mb-1">
+              التعريف والآلية المرضية:
+            </h4>
+            <p>
+              اختلال تنظيم الكالسيوم والفوسفور بواسطة هرمون الجاردرقية (PTH).
+              فرط الإفراز يسبب فرط كالسيوم الدم، بينما القصور يسبب نقص الكالسيوم
+              والتشنجات العضلية.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 gap-4">
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-purple-900 mb-1">التشخيص:</h4>
+              <p>
+                قياس نسبة الكالسيوم، الفوسفور، والهرمون بالدم، وفحص علامتي
+                شفوستك وتروسو.
+              </p>
+            </div>
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-purple-900 mb-1">العلاج والعمليات:</h4>
+              <p>
+                مكملات الكالسيوم وفيتامين د، مثبطات امتصاص العظام. جراحياً:
+                استئصال الغدد جارات الدرقية.
+              </p>
+            </div>
+          </div>
+          <div class="bg-purple-50 p-4 rounded-xl border border-purple-200">
+            <h4 class="font-bold text-purple-900 mb-1">
+              الرعاية التمريضية والرعاية الطارئة:
+            </h4>
+            <p>
+              توفير حقن جلوكونات الكالسيوم وأدوات فتح القصبة الهوائية بجانب
+              السرير. مراقبة علامات نقص الكالسيوم والتشنجات بعد الجراحة.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. اضطرابات نظام الغدد الصماء -->
+      <section
+        class="section-item bg-white rounded-2xl shadow-xl p-6 md:p-8 border-r-8 border-indigo-700 card-hover"
+        data-title="الغدد الصماء الهرمونات التمثيل الغذائي"
+      >
+        <h3 class="text-2xl font-bold text-slate-900 mb-2">
+          3. اضطرابات نظام الغدد الصماء (The Endocrine System Disorders)
+        </h3>
+        <div class="space-y-4 text-sm text-slate-700">
+          <div class="bg-slate-50 p-4 rounded-xl border">
+            <h4 class="font-bold text-indigo-900 mb-1">
+              التعريف والآلية المرضية:
+            </h4>
+            <p>
+              فرط أو نقص إفراز الهرمونات من الغدد الصماء مما يسبب تعطلاً في
+              التوازن الاستقلابي والوظيفي للجسم.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 gap-4">
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-indigo-900 mb-1">التشخيص:</h4>
+              <p>
+                تحاليل الهرمونات الدموية (TSH, Cortisol, ACTH)، اختبارات التحفيز
+                أو التثبيط، والتصوير بالرنين المغناطيسي أو المقطعي.
+              </p>
+            </div>
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-indigo-900 mb-1">العلاج والعمليات:</h4>
+              <p>
+                العلاج التعويضى للهرمونات، أدوية تثبيط الإفراز، اليود المشع.
+                جراحياً: استئصال الغدة النخامية أو الكظرية.
+              </p>
+            </div>
+          </div>
+          <div class="bg-indigo-50 p-4 rounded-xl border border-indigo-200">
+            <h4 class="font-bold text-indigo-900 mb-1">
+              الرعاية التمريضية والتثقيف:
+            </h4>
+            <p>
+              مراقبة العلامات الحيوية، الشوارد الكهربائية، والوزن. تثقيف المريض
+              حول الالتزام بالعلاج الهرموني مدى الحياة وعدم التوقف المفاجئ.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. مفاهيم التمريض الباطني الجراحي -->
+      <section
+        class="section-item bg-white rounded-2xl shadow-xl p-6 md:p-8 border-r-8 border-blue-700 card-hover"
+        data-title="مفاهيم التمريض الباطني الجراحي"
+      >
+        <h3 class="text-2xl font-bold text-slate-900 mb-2">
+          4. مفاهيم التمريض الباطني الجراحي (Medical-Surgical Nursing Concepts)
+        </h3>
+        <div class="space-y-4 text-sm text-slate-700">
+          <div class="bg-slate-50 p-4 rounded-xl border">
+            <h4 class="font-bold text-blue-900 mb-1">التعريف الأساسي:</h4>
+            <p>
+              التخصص الذي يدمج بين علم الأمراض، التقييم السريري، علم الأدوية،
+              والتفكير النقدي لتقديم الرعاية للمرضى البالغين ذوي الحالات الحادة
+              أو المزمنة أو الجراحية.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 gap-4">
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-blue-900 mb-1">
+                إطار العملية التمريضية:
+              </h4>
+              <p>
+                التقييم، التشخيص التمريضي (NANDA)، التخطيط، التنفيذ، والتقييم.
+              </p>
+            </div>
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-blue-900 mb-1">
+                سلامة المريض والحوكمة:
+              </h4>
+              <p>
+                مكافحة العدوى، حقوق إعطاء الأدوية، إدارة الألم، والتواصل المهني
+                الفعال (نظام SBAR).
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. البواسير -->
+      <section
+        class="section-item bg-white rounded-2xl shadow-xl p-6 md:p-8 border-r-8 border-teal-700 card-hover"
+        data-title="البواسير الشرج الأوردة"
+      >
+        <h3 class="text-2xl font-bold text-slate-900 mb-2">
+          5. البواسير (Hemorrhoids)
+        </h3>
+        <div class="space-y-4 text-sm text-slate-700">
+          <div class="bg-slate-50 p-4 rounded-xl border">
+            <h4 class="font-bold text-teal-900 mb-1">
+              التعريف والآلية المرضية:
+            </h4>
+            <p>
+              أوردة متورمة وملتهبة في منطقة الشرج والمستقيم ناجمة عن زيادة الضغط
+              (بسبب الإمساك المزمن، الحزق المستمر، أو الحمل).
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 gap-4">
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-teal-900 mb-1">التشخيص:</h4>
+              <p>فحص المستقيم الرقمي (DRE)، منظار الشرج والمستقيم.</p>
+            </div>
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-teal-900 mb-1">العلاج والعمليات:</h4>
+              <p>
+                حمية غنية بالأنسجة، السوائل، ملينات البراز، المغاطس الدافئة
+                (Sitz baths). جراحياً: الربط بالحلقات المطاطية أو استئصال
+                البواسير.
+              </p>
+            </div>
+          </div>
+          <div class="bg-teal-50 p-4 rounded-xl border border-teal-200">
+            <h4 class="font-bold text-teal-900 mb-1">
+              الرعاية التمريضية والتثقيف:
+            </h4>
+            <p>
+              إدارة الألم بعد الجراحة، المساعدة في جلسات المغاطس، تشجيع الحركة
+              المبكرة، والتثقيف بتناول الألياف وتجنب الحزق.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. اضطرابات القنوات الصفراوية والمرارة -->
+      <section
+        class="section-item bg-white rounded-2xl shadow-xl p-6 md:p-8 border-r-8 border-amber-700 card-hover"
+        data-title="القنوات الصفراوية والمرارة الحصوات"
+      >
+        <h3 class="text-2xl font-bold text-slate-900 mb-2">
+          6. اضطرابات القنوات الصفراوية والمرارة (Biliary Disorders)
+        </h3>
+        <div class="space-y-4 text-sm text-slate-700">
+          <div class="bg-slate-50 p-4 rounded-xl border">
+            <h4 class="font-bold text-amber-900 mb-1">
+              التعريف والآلية المرضية:
+            </h4>
+            <p>
+              تكون الحصوات المرراوية (Cholelithiasis) والتهاب المرارة
+              (Cholecystitis) الناتج عن ترسب الكوليسترول مسبباً انسداداً وركوداً
+              والتهاباً بكتيرياً.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 gap-4">
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-amber-900 mb-1">التشخيص:</h4>
+              <p>
+                الموجات فوق الصوتية للبطن (المعيار الذهبي)، مسح HIDA، ارتفاع
+                خلايا الدم البيضاء والبيليروبين.
+              </p>
+            </div>
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-amber-900 mb-1">العلاج والعمليات:</h4>
+              <p>
+                الصيام (NPO)، السوائل الوريدية، المضادات الحيوية، مسكنات الألم.
+                جراحياً: استئصال المرارة بالمنظار (Laparoscopic
+                Cholecystectomy).
+              </p>
+            </div>
+          </div>
+          <div class="bg-amber-50 p-4 rounded-xl border border-amber-200">
+            <h4 class="font-bold text-amber-900 mb-1">
+              الرعاية التمريضية والتثقيف:
+            </h4>
+            <p>
+              الرعاية قبل وبعد الجراحة، تقييم العلامات الحيوية، إدارة ألم الكتف
+              الناتج عن غازات المنظار، والتثقيف باتباع حمية منخفضة الدهون.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. التهاب الزائدة الدودية -->
+      <section
+        class="section-item bg-white rounded-2xl shadow-xl p-6 md:p-8 border-r-8 border-rose-700 card-hover"
+        data-title="التهاب الزائدة الدودية الجراحة"
+      >
+        <h3 class="text-2xl font-bold text-slate-900 mb-2">
+          7. التهاب الزائدة الدودية (Appendicitis)
+        </h3>
+        <div class="space-y-4 text-sm text-slate-700">
+          <div class="bg-slate-50 p-4 rounded-xl border">
+            <h4 class="font-bold text-rose-900 mb-1">
+              التعريف والآلية المرضية:
+            </h4>
+            <p>
+              التهاب حاد ناجم عن انسداد تجويف الزائدة، مما يؤدي لارتفاع الضغط،
+              نقص التروية، الغرغرينا، واحتمال انفجارها.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 gap-4">
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-rose-900 mb-1">التشخيص:</h4>
+              <p>
+                ألم في الربع السفلي الأيمن عند نقطة ماكبيرني (McBurney's point)،
+                ارتفاع كرات الدم البيضاء، والموجات فوق الصوتية أو الأشعة
+                المقطعية.
+              </p>
+            </div>
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-rose-900 mb-1">العلاج والعمليات:</h4>
+              <p>
+                صيام المريض، إعطاء مضادات حيوية وريدية. جراحياً: استئصال الزائدة
+                الدودية (عملية طارئة).
+              </p>
+            </div>
+          </div>
+          <div class="bg-rose-50 p-4 rounded-xl border border-rose-200">
+            <h4 class="font-bold text-rose-900 mb-1">
+              تحذير حرج ورعاية تمريضية:
+            </h4>
+            <p>
+              ⚠️ **يُمنع منعاً باتاً** إعطاء حقن شرجية أو ملينات أو كمادات ساخنة
+              لتجنب انفجار الزائدة. العناية بالجرح والتحكم بالألم بعد العملية.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. مرض القرحة الهضمية -->
+      <section
+        class="section-item bg-white rounded-2xl shadow-xl p-6 md:p-8 border-r-8 border-cyan-700 card-hover"
+        data-title="القرحة الهضمية المعدة الاثني عشر"
+      >
+        <h3 class="text-2xl font-bold text-slate-900 mb-2">
+          8. مرض القرحة الهضمية (Peptic Ulcer Disease - PUD)
+        </h3>
+        <div class="space-y-4 text-sm text-slate-700">
+          <div class="bg-slate-50 p-4 rounded-xl border">
+            <h4 class="font-bold text-cyan-900 mb-1">
+              التعريف والآلية المرضية:
+            </h4>
+            <p>
+              تقرح الغشاء المخاطي في المعدة أو الاثني عشر نتيجة تفوق العوامل
+              المدمرة (بكتيريا الملوية البوابية، مسكنات NSAIDs، الحمض) على خطوط
+              الدفاع المخاطية.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 gap-4">
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-cyan-900 mb-1">التشخيص:</h4>
+              <p>
+                المنظار العلوي (EGD) مع أخذ عينة، واختبارات بكتيريا المعدة
+                بالنفخ أو البراز.
+              </p>
+            </div>
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-cyan-900 mb-1">العلاج والعمليات:</h4>
+              <p>
+                مضادات حيوية للقضاء على البكتيريا، مثبطات مضخة البروتون (PPIs)،
+                مضادات الحموضة. جراحياً (للمضاعفات): قطع العصب الحائر أو استئصال
+                جزئي للمعدة.
+              </p>
+            </div>
+          </div>
+          <div class="bg-cyan-50 p-4 rounded-xl border border-cyan-200">
+            <h4 class="font-bold text-cyan-900 mb-1">
+              الرعاية التمريضية والتثقيف:
+            </h4>
+            <p>
+              مراقبة علامات النزيف الهضمي (البراز الأسود) والانفجار (صلابة البطن
+              والألم الشديد). التثقيف بالالتزام بالأدوية وتجنب المهيجات
+              الغذائية.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. داء السكري -->
+      <section
+        class="section-item bg-white rounded-2xl shadow-xl p-6 md:p-8 border-r-8 border-emerald-700 card-hover"
+        data-title="داء السكري الجلوكوز الأنسولين"
+      >
+        <h3 class="text-2xl font-bold text-slate-900 mb-2">
+          9. داء السكري (Diabetes Mellitus - DM)
+        </h3>
+        <div class="space-y-4 text-sm text-slate-700">
+          <div class="bg-slate-50 p-4 rounded-xl border">
+            <h4 class="font-bold text-emerald-900 mb-1">
+              التعريف والآلية المرضية:
+            </h4>
+            <p>
+              ارتفاع سكر الدم المزمن. النوع الأول: تدمير مناعي لخلايا بيتا
+              بالبنكرياس. النوع الثاني: مقاومة الأنسولين وقصور في إفرازه.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 gap-4">
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-emerald-900 mb-1">التشخيص:</h4>
+              <p>
+                فحص السكر الصائم ≥ 126 مجم/دل، التراكمي HbA1c ≥ 6.5%، اختبار
+                تحمل الجلوكوز.
+              </p>
+            </div>
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-emerald-900 mb-1">العلاج والعمليات:</h4>
+              <p>
+                العلاج بالأنسولين، خافضات السكر الفموية (ميتفورمين)، العلاج
+                الغذائي الطبي. جراحياً: جراحات السمنة (ل النوع الثاني).
+              </p>
+            </div>
+          </div>
+          <div class="bg-emerald-50 p-4 rounded-xl border border-emerald-200">
+            <h4 class="font-bold text-emerald-900 mb-1">
+              الرعاية التمريضية والعناية بالقدم السكري:
+            </h4>
+            <p>
+              مراقبة انخفاض/ارتفاع السكر والحموضة الكيتونية. تعليم المريض الفحص
+              اليومي للقدمين، التجفيف الجيد، تجنب المشي حافياً، والطريقة الصحيحة
+              لحقن الأنسولين.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. العناية بالمريض الخاضع لجراحة الفغرة -->
+      <section
+        class="section-item bg-white rounded-2xl shadow-xl p-6 md:p-8 border-r-8 border-teal-600 card-hover"
+        data-title="الفغرة الأمعاء الجراحة القولون"
+      >
+        <h3 class="text-2xl font-bold text-slate-900 mb-2">
+          10. العناية بالمريض الخاضع لجراحة الفغرة (Ostomy Surgery Care)
+        </h3>
+        <div class="space-y-4 text-sm text-slate-700">
+          <div class="bg-slate-50 p-4 rounded-xl border">
+            <h4 class="font-bold text-teal-800 mb-1">
+              التعريف والآلية المرضية:
+            </h4>
+            <p>
+              إنشاء فتحة جراحية (لفائفي أو قولوني) على جدار البطن لتحويل مسار
+              الإخراج بسبب الأورام، الالتهابات المعوية، أو الإصابات الرضحية.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 gap-4">
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-teal-800 mb-1">التشخيص:</h4>
+              <p>
+                منظار القولون، أخذ عينات، والأشعة المقطعية لتحديد الحالة المرضية
+                الأساسية.
+              </p>
+            </div>
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-teal-800 mb-1">العلاج والعمليات:</h4>
+              <p>
+                تحضير الأمعاء قبل الجراحة والدعم الغذائي. جراحياً: إنشاء فغرة
+                قولونية أو لفائفية.
+              </p>
+            </div>
+          </div>
+          <div class="bg-teal-50 p-4 rounded-xl border border-teal-200">
+            <h4 class="font-bold text-teal-800 mb-1">
+              تقييم الفغرة الحرج والرعاية التمريضية:
+            </h4>
+            <p>
+              ⚠️ تقييم لون الفغرة: **اللون الوردي/الأحمر والرطب** هو الطبيعي.
+              **اللون الأزرق/الأسود/الشاحب** يشير إلى نقص التروية (إبلاغ الجراح
+              فوراً!). تنظيف الجلد المحيط بدقة وقص الكيس بدقة.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11. اضطرابات الجهاز الهضمي -->
+      <section
+        class="section-item bg-white rounded-2xl shadow-xl p-6 md:p-8 border-r-8 border-sky-700 card-hover"
+        data-title="اضطرابات الجهاز الهضمي الارتجاع الانسداد"
+      >
+        <h3 class="text-2xl font-bold text-slate-900 mb-2">
+          11. اضطرابات الجهاز الهضمي (Gastrointestinal Disorders)
+        </h3>
+        <div class="space-y-4 text-sm text-slate-700">
+          <div class="bg-slate-50 p-4 rounded-xl border">
+            <h4 class="font-bold text-sky-900 mb-1">
+              التعريف والآلية المرضية:
+            </h4>
+            <p>
+              الأمراض التي تصيب القناة الهضمية (مثل الارتجاع المعدي المريئي،
+              التهاب القولون المناعي، انسداد الأمعاء، التهاب الرتج) وتتضمن تلفاً
+              مخاطياً والتهابات.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 gap-4">
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-sky-900 mb-1">التشخيص:</h4>
+              <p>
+                المنظار العلوي والسفلي، أشعة الباريوم، والأشعة المقطعية للبطن.
+              </p>
+            </div>
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-sky-900 mb-1">العلاج والعمليات:</h4>
+              <p>
+                مضادات الالتهاب، الكورتيزون، مثبطات الحموضة، وحمية قليلة
+                البقايا. جراحياً: استئصال الأجزاء المصابة من الأمعاء.
+              </p>
+            </div>
+          </div>
+          <div class="bg-sky-50 p-4 rounded-xl border border-sky-200">
+            <h4 class="font-bold text-sky-900 mb-1">
+              الرعاية التمريضية والتثقيف:
+            </h4>
+            <p>
+              مراقبة توازن السوائل، الوزن اليومي، أصوات الأمعاء، وخصائص البراز.
+              التثقيف بالتعديلات الغذائية والالتزام الدوائي.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 12. أمراض الجهاز الهضمي - الكبد - البنكرياس -->
+      <section
+        class="section-item bg-white rounded-2xl shadow-xl p-6 md:p-8 border-r-8 border-orange-700 card-hover"
+        data-title="الكبد البنكرياس التشمع التهاب البنكرياس"
+      >
+        <h3 class="text-2xl font-bold text-slate-900 mb-2">
+          12. أمراض الجهاز الهضمي - الكبد - البنكرياس (GI, Liver, & Pancreatic
+          Disorders)
+        </h3>
+        <div class="space-y-4 text-sm text-slate-700">
+          <div class="bg-slate-50 p-4 rounded-xl border">
+            <h4 class="font-bold text-orange-900 mb-1">
+              التعريف والآلية المرضية:
+            </h4>
+            <p>
+              تشمع الكبد (التليف وارتفاع ضغط الوريد البابـي) والتهاب البنكرياس
+              (الهضم الذاتي للأنسجة بفعل الإنزيمات المبكرة).
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 gap-4">
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-orange-900 mb-1">التشخيص:</h4>
+              <p>
+                وظائف الكبد، إنزيمات الأميليز والليباز، السونار، الأشعة
+                المقطعية، وفحص الفيبرو سكان وعينة الكبد.
+              </p>
+            </div>
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-orange-900 mb-1">العلاج والعمليات:</h4>
+              <p>
+                مدرات البول، اللاكتولوز، صيام المريض، وسوائل وريدية مكثفة.
+                إجراءات: بذل السوائل البطنية، المنظار العلاجي، وزراعة الكبد.
+              </p>
+            </div>
+          </div>
+          <div class="bg-orange-50 p-4 rounded-xl border border-orange-200">
+            <h4 class="font-bold text-orange-900 mb-1">
+              الرعاية التمريضية والتثقيف:
+            </h4>
+            <p>
+              مراقبة علامات الاعتلال الدماغي الكبدي ونزيف دواعي المريء. الامتناع
+              التام عن الكحول واتباع حمية منخفضة الصوديوم.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 13. السل الرئوي -->
+      <section
+        class="section-item bg-white rounded-2xl shadow-xl p-6 md:p-8 border-r-8 border-yellow-700 card-hover"
+        data-title="السل الرئوي العدوى البكتيريا"
+      >
+        <h3 class="text-2xl font-bold text-slate-900 mb-2">
+          13. السل الرئوي (Tuberculosis - TB)
+        </h3>
+        <div class="space-y-4 text-sm text-slate-700">
+          <div class="bg-slate-50 p-4 rounded-xl border">
+            <h4 class="font-bold text-yellow-900 mb-1">
+              التعريف والآلية المرضية:
+            </h4>
+            <p>
+              عدوى بكتيرية معدية تنتقل بالرذاذ التنفسي (بكتيريا المتفطرة السلية)
+              مسببة تكوين حبيبات (درنات) ونخراً جبنياً بأنسجة الرئة.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 gap-4">
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-yellow-900 mb-1">التشخيص:</h4>
+              <p>
+                اختبار التوبركلين الجلدي (Mantoux)، أشعة الصدر السينية، وفحص
+                وزراعة البلغم (AFB).
+              </p>
+            </div>
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-yellow-900 mb-1">العلاج والعمليات:</h4>
+              <p>
+                العلاج الدوائي طويل الأمد متعدد الأدوية (RIPE: ريفامبيسين،
+                إسونيازيد، بيرازيناميد، إيثامبوتول) لمدة تتراوح بين 6 إلى 9
+                أشهر.
+              </p>
+            </div>
+          </div>
+          <div class="bg-yellow-50 p-4 rounded-xl border border-yellow-200">
+            <h4 class="font-bold text-yellow-900 mb-1">
+              احتياطات العزل الهوائي والتثقيف:
+            </h4>
+            <p>
+              ⚠️ وضع المريض في **غرفة عزل ذات ضغط سلبي**. يجب على الطاقم ارتداء
+              **كمامات N95**. الالتزام الصارم بالعلاج وتحذير المريض بأن دواء
+              الريفامبيسين يلون إفرازات الجسم باللون البرتقالي/الأحمر.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 14. المرض الرئوي الانسدادي المزمن -->
+      <section
+        class="section-item bg-white rounded-2xl shadow-xl p-6 md:p-8 border-r-8 border-blue-600 card-hover"
+        data-title="المرض الرئوي الانسدادي المزمن COPD"
+      >
+        <h3 class="text-2xl font-bold text-slate-900 mb-2">
+          14. المرض الرئوي الانسدادي المزمن (COPD)
+        </h3>
+        <div class="space-y-4 text-sm text-slate-700">
+          <div class="bg-slate-50 p-4 rounded-xl border">
+            <h4 class="font-bold text-blue-800 mb-1">
+              التعريف والآلية المرضية:
+            </h4>
+            <p>
+              مرض رئوي تقدمي يضم التهاب القصبات المزمن وانتفاخ الرئة، مما يؤدي
+              إلى قيود في تدفق الهواء واحتباسه داخل الرئتين.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 gap-4">
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-blue-800 mb-1">التشخيص:</h4>
+              <p>
+                اختبار وظائف التنفس (Spirometry)، أشعة الصدر، وغازات الدم
+                الشرياني (ABGs).
+              </p>
+            </div>
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-blue-800 mb-1">العلاج والعمليات:</h4>
+              <p>
+                موسعات القصبات، الستيرويدات الاستنشاقية، إعادة التأهيل الرئوي.
+                جراحياً: جراحة تقليل حجم الرئة.
+              </p>
+            </div>
+          </div>
+          <div class="bg-blue-50 p-4 rounded-xl border border-blue-200">
+            <h4 class="font-bold text-blue-800 mb-1">
+              العلاج الأكسجيني الحرج والتثقيف:
+            </h4>
+            <p>
+              ⚠️ إعطاء **أكسجين بمعدل تدفق منخفض (1-2 لتر/دقيقة)**. التركيز
+              العالي يلغي الحافز التنفسي الناتج عن نقص الأكسجين مما قد يسبب
+              توقفاً تنفسياً! تعليم التنفس بزم الشفاه.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 15. اضطرابات الجهاز التنفسي العامة -->
+      <section
+        class="section-item bg-white rounded-2xl shadow-xl p-6 md:p-8 border-r-8 border-indigo-600 card-hover"
+        data-title="اضطرابات الجهاز التنفسي الالتهاب الرئوي الربو"
+      >
+        <h3 class="text-2xl font-bold text-slate-900 mb-2">
+          15. اضطرابات الجهاز التنفسي العامة (Respiratory System Disorders)
+        </h3>
+        <div class="space-y-4 text-sm text-slate-700">
+          <div class="bg-slate-50 p-4 rounded-xl border">
+            <h4 class="font-bold text-indigo-800 mb-1">
+              التعريف والآلية المرضية:
+            </h4>
+            <p>
+              الحالات التي تؤثر على تبادل الغازات أو التهوية (مثل الالتهاب
+              الرئوي، الربو، الانصمام الرئوي، ومتلازمة الضائقة التنفسية) وتتضمن
+              اختلال التروية والتهوية.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 gap-4">
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-indigo-800 mb-1">التشخيص:</h4>
+              <p>أشعة الصدر، غازات الدم، قياس التأكسج النبضي، ومزارع البلغم.</p>
+            </div>
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-indigo-800 mb-1">العلاج والعمليات:</h4>
+              <p>
+                العلاج بالأكسجين، موسعات القصبات، المضادات الحيوية. إجراءات: بزل
+                الصدر، تركيب أنبوب الصدر، وفتح القصبة الهوائية.
+              </p>
+            </div>
+          </div>
+          <div class="bg-indigo-50 p-4 rounded-xl border border-indigo-200">
+            <h4 class="font-bold text-indigo-800 mb-1">
+              الرعاية التمريضية والتثقيف:
+            </h4>
+            <p>
+              تقييم معدل التنفس، تشبع الأكسجين، وأصوات التنفس. وضعية فاولر
+              العالية، تمارين التنفس العميق، وتعليم استخدام البخاخات بطريقة
+              صحيحة.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 16. التمريض المحيط بالجراحة -->
+      <section
+        class="section-item bg-white rounded-2xl shadow-xl p-6 md:p-8 border-r-8 border-violet-700 card-hover"
+        data-title="التمريض المحيط بالجراحة العمليات"
+      >
+        <h3 class="text-2xl font-bold text-slate-900 mb-2">
+          16. التمريض المحيط بالجراحة (Perioperative Nursing - 5 Phases)
+        </h3>
+        <div class="space-y-4 text-sm text-slate-700">
+          <div class="bg-slate-50 p-4 rounded-xl border">
+            <h4 class="font-bold text-violet-900 mb-1">
+              التعريف والآلية المرضية:
+            </h4>
+            <p>
+              الرعاية خلال التجربة الجراحية الكاملة (قبل، وأثناء، وبعد الجراحة)
+              للتعامل مع استجابة الإجهاد الجراحي الحاد، وتقلبات الديناميكا
+              الدموية ومخاطر النزيف.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-2 gap-4">
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-violet-900 mb-1">مراحل الرعاية:</h4>
+              <ul class="list-disc list-inside space-y-1">
+                <li>
+                  <strong>قبل الجراحة (Pre-op):</strong> الموافقة المستنيرة،
+                  الصيام، إيقاف مميعات الدم.
+                </li>
+                <li>
+                  <strong>أثناء الجراحة (Intra-op):</strong> التوقف الإلزامي
+                  (Time-Out)، الأدوار الجراحية، والعد الثلاثي للأدوات والشاش.
+                </li>
+                <li>
+                  <strong>بعد الجراحة (Post-op / PACU):</strong> تأمين مجرى
+                  الهواء، قياس العلامات كل 15 دقيقة، إدارة الألم.
+                </li>
+              </ul>
+            </div>
+            <div class="bg-slate-50 p-4 rounded-xl border">
+              <h4 class="font-bold text-violet-900 mb-1">
+                الوقاية من المضاعفات:
+              </h4>
+              <p>
+                الحركة المبكرة، واستخدام جهاز قياس التنفس التحفيزي لمنع انخماص
+                الرئة والجلطات العميقة (DVT).
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- تذييل الصفحة -->
+    <footer
+      class="bg-slate-900 text-slate-400 py-8 text-center text-sm border-t border-slate-800 mt-20"
+    >
+      <p>
+        الموسوعة الإكلينيكية الكاملة لتمريض الباطنة والجراحة تصميم : محمد ابو
+        خليل 🩺 2026
+      </p>
+    </footer>
+
+    <!-- سكريبت الجافا سكريبت للجدولة التفاعلية والبحث الفوري -->
+    <script>
+      // بيانات مراحل رحلة المريض (Workflow Timeline)
+      const stagesData = {
+        admission: {
+          title: "1. مرحلة الاستقبال والدخول (Admission & Assessment)",
+          desc: "استقبال المريض بالقسم الداخلي أو الطوارئ، تقييم العلامات الحيوية، أخذ التاريخ المرضي الشامل، فتح الملف الطبي، وتقييم درجة الألم ومخاطر السقوط.",
+          action:
+            "💡 الإجراء التمريضي: قياس العلامات الحيوية الأساسية، تركيب خط وريدي (IV Line)، وتقييم حالة وعي المريض.",
+        },
+        preop: {
+          title: "2. التحضير قبل الجراحة (Preoperative Phase)",
+          desc: "التأكد من التوقيع على إقرار الموافقة المستنيرة (Consent)، الالتزام بالصيام (NPO)، إيقاف مميعات الدم بناءً على تعليمات الطبيب، والتحضير النفسي والجسدي للمريض.",
+          action:
+            "💡 الإجراء التمريضي: مراجعة التحاليل المعملية، إزالة الحُلي والأسنان الصناعية، وإعطاء الأدوية المهدئة المسبقة حسب الوصفة الطبية.",
+        },
+        intraop: {
+          title: "3. العمليات الجراحية والتعافي (Intraoperative & PACU Phase)",
+          desc: "مراقبة المريض تحت التخدير داخل غرفة العمليات (تطبيق معايير التوقف المؤقت Time-Out)، ثم نقله لوحدة الإفاقة (PACU) لمراقبة استقرار التنفس والدورة الدموية.",
+          action:
+            "💡 الإجراء التمريضي: مراقبة مجرى الهواء (Airway)، قياس العلامات الحيوية كل 15 دقيقة، ومراقبة كمية السوائل والنزيف الجراحي.",
+        },
+        discharge: {
+          title: "4. الرعاية والخروج من المستشفى (Discharge Phase)",
+          desc: "تقييم جاهزية المريض للخروج بعد استقرار حالته، تقديم التثقيف الصحي حول العناية بالجرح، الأدوية المنزلية، ونظام الغذاء المتوافق.",
+          action:
+            "💡 الإجراء التمريضي: تسليم تقرير الخروج الطبي، شرح مواعيد المتابعة بالعيادات الخارجية، والتنبيه بالعلامات الخطرة التي تستدعي العودة للمستشفى.",
+        },
+      };
+
+      // دالة تبديل مراحل الجدول الزمني
+      function showStage(stageKey) {
+        // إزالة التنسيق النشط من جميع الأزرار
+        document.querySelectorAll(".stage-btn").forEach((btn) => {
+          btn.classList.remove("bg-indigo-600", "text-white", "shadow");
+          btn.classList.add("bg-slate-100", "text-slate-700");
+        });
+
+        // إضافة التنسيق النشط للزر المختار
+        const activeBtn = document.getElementById(`btn-${stageKey}`);
+        activeBtn.classList.remove("bg-slate-100", "text-slate-700");
+        activeBtn.classList.add("bg-indigo-600", "text-white", "shadow");
+
+        // تحديث المحتوى المعروض
+        const contentDiv = document.getElementById("stage-content");
+        const data = stagesData[stageKey];
+        contentDiv.innerHTML = `
+                <h4 class="text-lg font-bold text-indigo-900 mb-2">${data.title}</h4>
+                <p class="text-slate-700 text-sm mb-3">${data.desc}</p>
+                <div class="text-xs font-semibold text-indigo-700 bg-white p-3 rounded border border-indigo-200">
+                    ${data.action}
+                </div>
+            `;
+      }
+
+      // دالة البحث الفوري التفاعلي لفلترة الأقسام بناءً على كتابة المستخدم
+      const searchInput = document.getElementById("searchInput");
+      searchInput.addEventListener("input", function (e) {
+        const term = e.target.value.toLowerCase().trim();
+        const sections = document.querySelectorAll(".section-item");
+
+        sections.forEach((section) => {
+          const keywords = section.getAttribute("data-title").toLowerCase();
+          const textContent = section.innerText.toLowerCase();
+
+          if (
+            keywords.includes(term) ||
+            textContent.includes(term) ||
+            term === ""
+          ) {
+            section.style.display = "block";
+          } else {
+            section.style.display = "none";
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>بوابة طلاب التمريض</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: "Cairo", sans-serif;
+      }
+
+      body {
+        background: linear-gradient(
+          135deg,
+          #0f172a 0%,
+          #1e3a8a 50%,
+          #0284c7 100%
+        );
+        color: #f8fafc;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .hero {
+        text-align: center;
+        padding: 60px 20px 20px;
+      }
+
+      .hero h1 {
+        font-size: 2.8rem;
+        font-weight: 900;
+        margin-bottom: 15px;
+        background: linear-gradient(to right, #38bdf8, #818cf8);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .hero p {
+        font-size: 1.2rem;
+        color: #cbd5e1;
+        max-width: 600px;
+        margin: 0 auto;
+        line-height: 1.6;
+      }
+
+      .container {
+        max-width: 1200px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 40px 20px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 25px;
+        align-items: stretch; /* تجعل جميع البطاقات بنفس الارتفاع تلقائياً */
+      }
+
+      .card {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 20px;
+        padding: 30px 20px;
+        text-align: center;
+        transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        position: relative;
+        overflow: hidden;
+        display: flex; /* جعل البطاقة عنصر مرن لترتيب محتواها عمودياً */
+        flex-direction: column; /* ترتيب العناصر فوق بعضها */
+        justify-content: space-between; /* توزيع المساحة ودفع الزر للأسفل تماماً */
+      }
+
+      .card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 4px;
+        background: linear-gradient(to right, #38bdf8, #818cf8);
+        opacity: 0;
+        transition: opacity 0.3s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-8px);
+        background: rgba(255, 255, 255, 0.08);
+        border-color: rgba(56, 189, 248, 0.4);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+      }
+
+      .card:hover::before {
+        opacity: 1;
+      }
+
+      /* حاوية محتوى البطاقة العلوي لضبط الترتيب */
+      .card-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .icon {
+        font-size: 2.8rem;
+        margin-bottom: 20px;
+        display: inline-block;
+      }
+
+      .card h3 {
+        font-size: 1.4rem;
+        font-weight: 700;
+        color: #ffffff;
+        margin-bottom: 12px;
+      }
+
+      .card p {
+        font-size: 0.95rem;
+        color: #94a3b8;
+        line-height: 1.6;
+        margin-bottom: 25px;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 10px 24px;
+        background: linear-gradient(135deg, #0ea5e9, #2563eb);
+        color: white;
+        text-decoration: none;
+        border-radius: 30px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3);
+        margin-top: auto; /* يثبت الزر في أسفل البطاقة تماماً */
+      }
+
+      .btn:hover {
+        background: linear-gradient(135deg, #0284c7, #1d4ed8);
+        box-shadow: 0 6px 16px rgba(14, 165, 233, 0.5);
+        transform: scale(1.05);
+      }
+
+      footer {
+        text-align: center;
+        padding: 20px;
+        color: #64748b;
+        font-size: 0.9rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="hero">
+      <h1>أهلاً بك يا ملاك الرحمة 🩺</h1>
+      <p>
+        بوابتك الأكاديمية الاحترافية لتسهيل وتجميع أهم المواد والعلوم التمريضية
+        في مكان واحد
+      </p>
+    </div>
+
+    <div class="container">
+      <!-- البوكس الأول: جراحة باطنة 1 -->
+      <div class="card">
+        <div class="card-content">
+          <div class="icon">🏥</div>
+          <h3>جراحة باطنة 1</h3>
+          <p>
+            تعرف على أساسيات الرعاية التمريضية المتقدمة للحالات المرضية الباطنية
+            والجراحية وطرق تقييمها بدقة.
+          </p>
+        </div>
+        <a href="chek.html" class="btn">استكشف المادة</a>
+      </div>
+
+      <!-- البوكس الثاني: علم الأدوية -->
+      <div class="card">
+        <div class="card-content">
+          <div class="icon">💊</div>
+          <h3>علم الأدوية</h3>
+          <p>
+            دليلك الشامل لفهم آليات عمل الأدوية، الجرعات، التداخلات الدوائية،
+            والاحتياطات التمريضية.
+          </p>
+        </div>
+        <a href="pharmacology.html" class="btn">استكشف المادة</a>
+      </div>
+
+      <!-- البوكس الثالث: التشريح ووظائف الأعضاء -->
+      <div class="card">
+        <div class="card-content">
+          <div class="icon">🫀</div>
+          <h3>التشريح ووظائف الأعضاء</h3>
+          <p>
+            استكشف تفاصيل أجهزة جسم الإنسان العجيبة وكيفية عملها بتناغم دقيق
+            لدعم الحياة والصحة.
+          </p>
+        </div>
+        <a href="Clinical Masterclass.html" class="btn">استكشف المادة</a>
+      </div>
+
+      <!-- البوكس الرابع: المصطلحات الطبية -->
+      <div class="card">
+        <div class="card-content">
+          <div class="icon">📖</div>
+          <h3>المصطلحات الطبية</h3>
+          <p>
+            أتقن لغة المستشفيات والكوادر الصحية عبر فهم الجذور، البوادئ،
+            واللواحق الطبية باحترافية.
+          </p>
+        </div>
+        <a href="Vital Signs .html" class="btn">استكشف المادة</a>
+      </div>
+    </div>
+
+    <footer>جميع الحقوق محفوظة © 2026 - منصة طلاب التمريض</footer>
+  </body>
+</html>

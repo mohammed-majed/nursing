@@ -1,0 +1,2478 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الموسوعة الشاملة لمصطلحات التمريض - 200 مصطلح</title>
+    <style>
+      :root {
+        --primary-color: #0284c7;
+        --secondary-color: #0369a1;
+        --bg-color: #f8fafc;
+        --card-bg: #ffffff;
+        --text-color: #334155;
+        --border-color: #e2e8f0;
+        --accent-green: #10b981;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background-color: var(--bg-color);
+        color: var(--text-color);
+        margin: 0;
+        padding: 0;
+        line-height: 1.6;
+      }
+
+      header {
+        background: linear-gradient(
+          135deg,
+          var(--primary-color),
+          var(--secondary-color)
+        );
+        color: white;
+        text-align: center;
+        padding: 2.5rem 1rem;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      }
+
+      header h1 {
+        margin: 0;
+        font-size: 2.2rem;
+      }
+
+      header p {
+        margin: 0.5rem 0 0;
+        font-size: 1.1rem;
+        opacity: 0.9;
+      }
+
+      .container {
+        max-width: 1100px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+      }
+
+      .search-box {
+        margin-bottom: 2rem;
+        text-align: center;
+      }
+
+      .search-box input {
+        width: 100%;
+        max-width: 600px;
+        padding: 0.9rem 1.5rem;
+        font-size: 1.1rem;
+        border: 2px solid var(--border-color);
+        border-radius: 50px;
+        outline: none;
+        transition: all 0.3s ease;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+      }
+
+      .search-box input:focus {
+        border-color: var(--primary-color);
+        box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+      }
+
+      .section-title {
+        color: var(--secondary-color);
+        border-right: 4px solid var(--primary-color);
+        padding-right: 12px;
+        margin: 2.5rem 0 1rem;
+        font-size: 1.4rem;
+      }
+
+      .table-container {
+        background: var(--card-bg);
+        border-radius: 12px;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        overflow-x: auto;
+        margin-bottom: 2rem;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: right;
+        white-space: nowrap;
+      }
+
+      th,
+      td {
+        padding: 0.9rem 1.2rem;
+        border-bottom: 1px solid var(--border-color);
+      }
+
+      th {
+        background-color: #f1f5f9;
+        color: #1e293b;
+        font-weight: 600;
+      }
+
+      tr:last-child td {
+        border-bottom: none;
+      }
+
+      tr:hover {
+        background-color: #f8fafc;
+      }
+
+      .pronunciation {
+        color: #64748b;
+        font-style: italic;
+      }
+
+      .speak-btn {
+        background-color: var(--accent-green);
+        color: white;
+        border: none;
+        padding: 0.4rem 0.8rem;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 0.9rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        transition: background 0.2s;
+      }
+
+      .speak-btn:hover {
+        background-color: #059669;
+      }
+
+      footer {
+        text-align: center;
+        padding: 1.5rem;
+        background-color: #1e293b;
+        color: #94a3b8;
+        font-size: 0.9rem;
+        margin-top: 3rem;
+      }
+
+      @media (max-width: 768px) {
+        table {
+          font-size: 0.9rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>🩺 المرجع الشامل لمصطلحات التمريض (200 مصطلح دقيق)</h1>
+      <p>مرجعك المتكامل مع النطق الصوتي الفوري والترجمة العربية الدقيقة</p>
+    </header>
+
+    <div class="container">
+      <!-- حقل البحث -->
+      <div class="search-box">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="ابحث بين 200 مصطلح أو ترجمة..."
+          onkeyup="searchTable()"
+        />
+      </div>
+
+      <div id="contentArea">
+        <!-- 1. العلامات الحيوية والتقييم -->
+        <h3 class="section-title">
+          1. العلامات الحيوية والتقييم (Vital Signs & Assessment)
+        </h3>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>المصطلح الطبي (English)</th>
+                <th>النطق بالعربية</th>
+                <th>المعنى بالعربية</th>
+                <th>نطق صوتي</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Vital Signs</td>
+                <td class="pronunciation">فايتال ساينز</td>
+                <td>العلامات الحيوية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Vital Signs')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Blood Pressure</td>
+                <td class="pronunciation">بلاد بريشر</td>
+                <td>ضغط الدم</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Blood Pressure')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Heart Rate</td>
+                <td class="pronunciation">هارت ريت</td>
+                <td>معدل ضربات القلب</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Heart Rate')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Temperature</td>
+                <td class="pronunciation">تيمبراتشر</td>
+                <td>درجة الحرارة</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Temperature')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Respiration Rate</td>
+                <td class="pronunciation">ريسبيريشن ريت</td>
+                <td>معدل التنفس</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Respiration Rate')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Oxygen Saturation</td>
+                <td class="pronunciation">أكسجين ساتوريشن</td>
+                <td>تشبع الأكسجين</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('Oxygen Saturation')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Pulse</td>
+                <td class="pronunciation">بالس</td>
+                <td>النبض</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Pulse')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Pain Scale</td>
+                <td class="pronunciation">بين سكاي ل</td>
+                <td>مقياس الألم</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Pain Scale')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Level of Consciousness</td>
+                <td class="pronunciation">ليفيل أوف كونشيسنس</td>
+                <td>مستوى الوعي</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('Level of Consciousness')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Admission</td>
+                <td class="pronunciation">أدميشن</td>
+                <td>دخول المريض للمستشفى</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Admission')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Discharge</td>
+                <td class="pronunciation">ديشارج</td>
+                <td>خروج المريض</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Discharge')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Shift</td>
+                <td class="pronunciation">شِفت</td>
+                <td>نوبة عمل</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Shift')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Medical History</td>
+                <td class="pronunciation">مديكال هيستوري</td>
+                <td>التاريخ المرضي</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Medical History')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Chief Complaint</td>
+                <td class="pronunciation">تشيف كومبلاينت</td>
+                <td>الشكوى الرئيسية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Chief Complaint')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Diagnosis</td>
+                <td class="pronunciation">دايغونسيس</td>
+                <td>التشخيص الطبي</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Diagnosis')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Prognosis</td>
+                <td class="pronunciation">بروكنوسيس</td>
+                <td>التكهن بمصار المرض</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Prognosis')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Triage</td>
+                <td class="pronunciation">ترياج</td>
+                <td>فرز الحالات الطارئة</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Triage')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Chart</td>
+                <td class="pronunciation">شارت</td>
+                <td>الملف الطبي للمريض</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Chart')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Progress Note</td>
+                <td class="pronunciation">بروجريس نوت</td>
+                <td>ملاحظات تطور الحالة</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Progress Note')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Handover</td>
+                <td class="pronunciation">هاند أوفير</td>
+                <td>تسليم نوبة العمل</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Handover')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 2. الأدوية وطرق الإعطاء -->
+        <h3 class="section-title">
+          2. الأدوية وطرق الإعطاء (Medications & Administration)
+        </h3>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>المصطلح الطبي (English)</th>
+                <th>النطق بالعربية</th>
+                <th>المعنى بالعربية</th>
+                <th>نطق صوتي</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Intravenous</td>
+                <td class="pronunciation">إنترا فيناس</td>
+                <td>عن طريق الوريد</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Intravenous')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Intramuscular</td>
+                <td class="pronunciation">إنترا مسكولار</td>
+                <td>في العضل</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Intramuscular')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Subcutaneous</td>
+                <td class="pronunciation">ساب كيوتينيس</td>
+                <td>تحت الجلد</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Subcutaneous')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Oral</td>
+                <td class="pronunciation">أورال</td>
+                <td>عن طريق الفم</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Oral')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Topical</td>
+                <td class="pronunciation">توبيكال</td>
+                <td>موضعي على الجلد</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Topical')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Sublingual</td>
+                <td class="pronunciation">ساب لينغوال</td>
+                <td>تحت اللسان</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Sublingual')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Inhalation</td>
+                <td class="pronunciation">إنهاليشن</td>
+                <td>استنشاق</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Inhalation')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Rectal</td>
+                <td class="pronunciation">ريكتال</td>
+                <td>عن طريق الشرج</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Rectal')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Dosage</td>
+                <td class="pronunciation">دوسيج</td>
+                <td>الجرعة</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Dosage')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Side Effects</td>
+                <td class="pronunciation">سايد إفيكتس</td>
+                <td>الآثار الجانبية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Side Effects')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Prescription</td>
+                <td class="pronunciation">بريسكريبتشن</td>
+                <td>وصفة طبية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Prescription')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Analgesic</td>
+                <td class="pronunciation">أنالجيسيك</td>
+                <td>مسكن للألم</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Analgesic')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Antibiotic</td>
+                <td class="pronunciation">أنتی بايوتيك</td>
+                <td>مضاد حيوي</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Antibiotic')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Antipyretic</td>
+                <td class="pronunciation">أنتي بايريتيك</td>
+                <td>خافض للحرارة</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Antipyretic')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Anticoagulant</td>
+                <td class="pronunciation">أنتي كواغيولانت</td>
+                <td>مضاد لتخثر الدم</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Anticoagulant')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Diuretic</td>
+                <td class="pronunciation">دايوريتيك</td>
+                <td>مدر للبول</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Diuretic')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Sedative</td>
+                <td class="pronunciation">سيداتيڤ</td>
+                <td>مهدئ / منوم</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Sedative')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Insulin</td>
+                <td class="pronunciation">إنسولين</td>
+                <td>هرمون الأنسولين</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Insulin')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Vitamins</td>
+                <td class="pronunciation">فيتامينز</td>
+                <td>فيتامينات</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Vitamins')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Overdose</td>
+                <td class="pronunciation">أوفر دوز</td>
+                <td>جرعة زائدة</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Overdose')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 3. الأدوات والمعدات الطبية -->
+        <h3 class="section-title">
+          3. الأدوات والمعدات الطبية (Medical Equipment)
+        </h3>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>المصطلح الطبي (English)</th>
+                <th>النطق بالعربية</th>
+                <th>المعنى بالعربية</th>
+                <th>نطق صوتي</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Syringe</td>
+                <td class="pronunciation">سيرينج</td>
+                <td>حقنة / سرنجة</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Syringe')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Needle</td>
+                <td class="pronunciation">نيدل</td>
+                <td>إبرة</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Needle')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Stethoscope</td>
+                <td class="pronunciation">ستاثوسكوب</td>
+                <td>سماعة الطبيب</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Stethoscope')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Thermometer</td>
+                <td class="pronunciation">ثيرمومتر</td>
+                <td>مقياس الحرارة</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Thermometer')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>IV Catheter</td>
+                <td class="pronunciation">آي في كاثلتر</td>
+                <td>قسطرة وريدية (كانولا)</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('IV Catheter')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Foley Catheter</td>
+                <td class="pronunciation">فولي كاثلتر</td>
+                <td>قسطرة بولية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Foley Catheter')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Bandage</td>
+                <td class="pronunciation">بانديدج</td>
+                <td>ضماد طبي</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Bandage')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Gauze</td>
+                <td class="pronunciation">جوز</td>
+                <td>شاش طبي</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Gauze')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Surgical Gloves</td>
+                <td class="pronunciation">سيرجيكال غلوفس</td>
+                <td>قفازات جراحية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Surgical Gloves')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Face Mask</td>
+                <td class="pronunciation">فيس ماسك</td>
+                <td>قناع وجه طبي</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Face Mask')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Wheelchair</td>
+                <td class="pronunciation">ويلتشير</td>
+                <td>كرسي متحرك</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Wheelchair')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Stretcher</td>
+                <td class="pronunciation">ستريتشير</td>
+                <td>نقالة مرضى</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Stretcher')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>IV Stand</td>
+                <td class="pronunciation">آي في ستاند</td>
+                <td>حامل المحاليل</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('IV Stand')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Sphygmomanometer</td>
+                <td class="pronunciation">سفيغومو مانوميتر</td>
+                <td>جهاز قياس الضغط</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Sphygmomanometer')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Glucometer</td>
+                <td class="pronunciation">غلوكوميتر</td>
+                <td>جهاز قياس السكر</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Glucometer')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Pulse Oximeter</td>
+                <td class="pronunciation">بالس أوكسيميتر</td>
+                <td>جهاز قياس الأكسجين</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Pulse Oximeter')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Oxygen Mask</td>
+                <td class="pronunciation">أكسجين ماسك</td>
+                <td>قناع أكسجين</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Oxygen Mask')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Scalpel</td>
+                <td class="pronunciation">سكالبيل</td>
+                <td>مشرط جراحي</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Scalpel')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Forceps</td>
+                <td class="pronunciation">فورسيبس</td>
+                <td>ملقط جراحي</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Forceps')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Crutches</td>
+                <td class="pronunciation">كراتشيز</td>
+                <td>عكازات مشي</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Crutches')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 4. الأعراض والحالات المرضية -->
+        <h3 class="section-title">
+          4. الأعراض والحالات المرضية (Symptoms & Conditions)
+        </h3>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>المصطلح الطبي (English)</th>
+                <th>النطق بالعربية</th>
+                <th>المعنى بالعربية</th>
+                <th>نطق صوتي</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Acute</td>
+                <td class="pronunciation">أكيوت</td>
+                <td>حاد (قصير الأمد)</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Acute')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Chronic</td>
+                <td class="pronunciation">كرونيك</td>
+                <td>مزمن (مستمر)</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Chronic')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Nausea</td>
+                <td class="pronunciation">نوسيا</td>
+                <td>غثيان</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Nausea')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Vomiting</td>
+                <td class="pronunciation">فوميتينغ</td>
+                <td>قيء</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Vomiting')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Dizziness</td>
+                <td class="pronunciation">ديزنيس</td>
+                <td>دوخة / دوار</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Dizziness')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Edema</td>
+                <td class="pronunciation">إيديما</td>
+                <td>تورم / احتباس سوائل</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Edema')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Infection</td>
+                <td class="pronunciation">إنفكشن</td>
+                <td>عدوى جرثومية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Infection')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Inflammation</td>
+                <td class="pronunciation">إينفلوميشن</td>
+                <td>التهاب</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Inflammation')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Fever</td>
+                <td class="pronunciation">فيفير</td>
+                <td>حمى / ارتفاع الحرارة</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Fever')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Headache</td>
+                <td class="pronunciation">هيدك</td>
+                <td>صداع</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Headache')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Fatigue</td>
+                <td class="pronunciation">فاتيغ</td>
+                <td>إرهاق وتعب عام</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Fatigue')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Dyspnea</td>
+                <td class="pronunciation">ديسبنيا</td>
+                <td>ضيق في التنفس</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Dyspnea')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Cough</td>
+                <td class="pronunciation">كوف</td>
+                <td>سعال / كحة</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Cough')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Diarrhea</td>
+                <td class="pronunciation">داياريا</td>
+                <td>إسهال</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Diarrhea')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Constipation</td>
+                <td class="pronunciation">كونستيباشن</td>
+                <td>إمساك</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Constipation')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Hemorrhage</td>
+                <td class="pronunciation">هيموراج</td>
+                <td>نزيف ددمي حاد</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Hemorrhage')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Fracture</td>
+                <td class="pronunciation">فراكتشر</td>
+                <td>كسر عظام</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Fracture')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Wound</td>
+                <td class="pronunciation">ووند</td>
+                <td>جرح</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Wound')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Burn</td>
+                <td class="pronunciation">بيرن</td>
+                <td>حرق</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Burn')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Allergy</td>
+                <td class="pronunciation">أليرجي</td>
+                <td>حساسية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Allergy')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 5. أقسام المستشفى والتخصصات -->
+        <h3 class="section-title">
+          5. أقسام المستشفى والتخصصات (Hospital Departments)
+        </h3>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>المصطلح الطبي (English)</th>
+                <th>النطق بالعربية</th>
+                <th>المعنى بالعربية</th>
+                <th>نطق صوتي</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Intensive Care Unit</td>
+                <td class="pronunciation">آي سي يو</td>
+                <td>العناية المركزة</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('Intensive Care Unit')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Emergency Room</td>
+                <td class="pronunciation">إي آر</td>
+                <td>قسم الطوارئ</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Emergency Room')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Operating Room</td>
+                <td class="pronunciation">أو آر</td>
+                <td>غرفة العمليات</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Operating Room')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Pediatrics</td>
+                <td class="pronunciation">بيديَاتريكس</td>
+                <td>قسم الأطفال</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Pediatrics')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Obstetrics & Gynecology</td>
+                <td class="pronunciation">أوبستتريكس أند غاينكولوجي</td>
+                <td>النساء والتوليد</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('Obstetrics and Gynecology')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Cardiology</td>
+                <td class="pronunciation">كارديولوجي</td>
+                <td>أمراض القلب</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Cardiology')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Neurology</td>
+                <td class="pronunciation">نيورولوجي</td>
+                <td>الأعصاب</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Neurology')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Orthopedics</td>
+                <td class="pronunciation">أورثوبيديكس</td>
+                <td>قسم العظام</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Orthopedics')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Oncology</td>
+                <td class="pronunciation">أونكولوجي</td>
+                <td>الأورام والسرطان</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Oncology')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Radiology</td>
+                <td class="pronunciation">رياديولوجي</td>
+                <td>قسم الأشعة</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Radiology')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Laboratory</td>
+                <td class="pronunciation">لابوراتوري</td>
+                <td>المختبر الطبي</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Laboratory')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Physical Therapy</td>
+                <td class="pronunciation">فيزيكال ثيرابي</td>
+                <td>العلاج الطبيعي</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Physical Therapy')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Dermatology</td>
+                <td class="pronunciation">ديرماتولوجي</td>
+                <td>قسم الجلدية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Dermatology')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Ophthalmology</td>
+                <td class="pronunciation">أفثالمولوجي</td>
+                <td>قسم العيون</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Ophthalmology')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Psychiatry</td>
+                <td class="pronunciation">سايكاتري</td>
+                <td>الطب النفسي</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Psychiatry')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Urology</td>
+                <td class="pronunciation">يورولوجي</td>
+                <td>جراحة المسالك البولية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Urology')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Nephrology</td>
+                <td class="pronunciation">نِفرولوجي</td>
+                <td>أمراض الكلى</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Nephrology')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Pulmonology</td>
+                <td class="pronunciation">پولمونولوجي</td>
+                <td>أمراض الجهاز التنفسي</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Pulmonology')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Gastroenterology</td>
+                <td class="pronunciation">غاستروإنتيرولوجي</td>
+                <td>الجهاز الهضمي والمناظير</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Gastroenterology')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Infectious Disease</td>
+                <td class="pronunciation">إنفيكشيس ديزيز</td>
+                <td>قسم الأمراض المعدية</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('Infectious Disease')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 6. الرعاية التمريضية والإجراءات السريرية -->
+        <h3 class="section-title">
+          6. الرعاية التمريضية والإجراءات (Nursing Care & Procedures)
+        </h3>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>المصطلح الطبي (English)</th>
+                <th>النطق بالعربية</th>
+                <th>المعنى بالعربية</th>
+                <th>نطق صوتي</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Wound Care</td>
+                <td class="pronunciation">ووند كير</td>
+                <td>العناية بالجروح</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Wound Care')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Hygiene Care</td>
+                <td class="pronunciation">هايجين كير</td>
+                <td>العناية بالنظافة الشخصية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Hygiene Care')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Bed Bath</td>
+                <td class="pronunciation">بيد باث</td>
+                <td>حمام المريض على السرير</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Bed Bath')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Positioning</td>
+                <td class="pronunciation">بوزيشينينغ</td>
+                <td>تغيير وضعية المريض</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Positioning')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Supine Position</td>
+                <td class="pronunciation">سوباين بوزيشن</td>
+                <td>الوضع على الظهر</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Supine Position')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Prone Position</td>
+                <td class="pronunciation">برون بوزيشن</td>
+                <td>الوضع على البطن</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Prone Position')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Lateral Position</td>
+                <td class="pronunciation">لاتيرال بوزيشن</td>
+                <td>الوضع الجانبي</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Lateral Position')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Fowler Position</td>
+                <td class="pronunciation">فاولر بوزيشن</td>
+                <td>وضعية الجلوس النصفية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Fowler Position')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Aspiration</td>
+                <td class="pronunciation">أسبيراشن</td>
+                <td>الشفط / استنشاق سوائل</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Aspiration')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Suctioning</td>
+                <td class="pronunciation">ساكشنينغ</td>
+                <td>سحب الإفرازات</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Suctioning')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Specimen Collection</td>
+                <td class="pronunciation">سبسيمين كوليكشن</td>
+                <td>جمع عينات الفحص</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('Specimen Collection')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Blood Sample</td>
+                <td class="pronunciation">بلاد سامبل</td>
+                <td>عينة دم</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Blood Sample')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Urine Specimen</td>
+                <td class="pronunciation">يورين سبسيمين</td>
+                <td>عينة بول</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Urine Specimen')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Enema</td>
+                <td class="pronunciation">إنيما</td>
+                <td>حقنة شرجية للتطهير</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Enema')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Gastric Feeding</td>
+                <td class="pronunciation">غاستريك فيدينغ</td>
+                <td>التغذية عبر الأنبوب المعوي</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Gastric Feeding')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Nasogastric Tube (NG)</td>
+                <td class="pronunciation">نازوغاستريك تيوب</td>
+                <td>أنبوب الأنف المعوي</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Nasogastric Tube')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>IV Cannulation</td>
+                <td class="pronunciation">آي في كانيوليشن</td>
+                <td>تركيب إبرة الوريد</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('IV Cannulation')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Phlebotomy</td>
+                <td class="pronunciation">فلبوتومي</td>
+                <td>بزل الوريد لسحب الدم</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Phlebotomy')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Suture Removal</td>
+                <td class="pronunciation">سوتشر ريموفال</td>
+                <td>إزالة الغرز الجراحية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Suture Removal')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Infection Control</td>
+                <td class="pronunciation">إنفكشن كونترول</td>
+                <td>مكافحة العدوى</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('Infection Control')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 7. التشريح البشري والأعضاء -->
+        <h3 class="section-title">
+          7. التشريح البشري والأعضاء (Human Anatomy & Organs)
+        </h3>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>المصطلح الطبي (English)</th>
+                <th>النطق بالعربية</th>
+                <th>المعنى بالعربية</th>
+                <th>نطق صوتي</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Cardiovascular System</td>
+                <td class="pronunciation">كارديوفاسكولار</td>
+                <td>جهاز الدورة الدموية والقلب</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('Cardiovascular System')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Respiratory System</td>
+                <td class="pronunciation">ريسبيراتوري</td>
+                <td>الجهاز التنفسي</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('Respiratory System')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Nervous System</td>
+                <td class="pronunciation">نيرفاس سيستم</td>
+                <td>الجهاز العصبي</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Nervous System')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Digestive System</td>
+                <td class="pronunciation">دايجستيف سيستم</td>
+                <td>الجهاز الهضمي</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Digestive System')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Urinary System</td>
+                <td class="pronunciation">يوريناري سيستم</td>
+                <td>الجهاز البولي</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Urinary System')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Musculoskeletal System</td>
+                <td class="pronunciation">مسكولوسكليتال</td>
+                <td>الجهاز العضلي الهيكلي</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('Musculoskeletal System')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Endocrine System</td>
+                <td class="pronunciation">إندوكراين سيستم</td>
+                <td>جهاز الغدد الصماء</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Endocrine System')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Immune System</td>
+                <td class="pronunciation">إميوني سيستم</td>
+                <td>الجهاز المناعي</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Immune System')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Integumentary System</td>
+                <td class="pronunciation">إنتيغومينتاري</td>
+                <td>جهاز الجلد والغلاف الخارجي</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('Integumentary System')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Lymphatic System</td>
+                <td class="pronunciation">ليمفاتيك سيستم</td>
+                <td>الجهاز الليمفاوي</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Lymphatic System')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Artery</td>
+                <td class="pronunciation">أرتيري</td>
+                <td>شريان</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Artery')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Vein</td>
+                <td class="pronunciation">ڤين</td>
+                <td>وريد</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Vein')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Capillary</td>
+                <td class="pronunciation">كابيلاري</td>
+                <td>شعيرات دموية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Capillary')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Lung</td>
+                <td class="pronunciation">لنغ</td>
+                <td>رئة</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Lung')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Liver</td>
+                <td class="pronunciation">ليڤر</td>
+                <td>كبد</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Liver')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Kidney</td>
+                <td class="pronunciation">كيدني</td>
+                <td>كلية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Kidney')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Stomach</td>
+                <td class="pronunciation">ستوماك</td>
+                <td>المعدة</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Stomach')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Brain</td>
+                <td class="pronunciation">برين</td>
+                <td>المخ / الدماغ</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Brain')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Spine</td>
+                <td class="pronunciation">سباين</td>
+                <td>العمود الفقري</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Spine')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Skin</td>
+                <td class="pronunciation">سكين</td>
+                <td>الجلد</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Skin')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 8. المختبرات وتحاليل الدم -->
+        <h3 class="section-title">
+          8. المختبرات وتحاليل الدم (Laboratory Tests)
+        </h3>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>المصطلح الطبي (English)</th>
+                <th>النطق بالعربية</th>
+                <th>المعنى بالعربية</th>
+                <th>نطق صوتي</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Complete Blood Count (CBC)</td>
+                <td class="pronunciation">سي بي سي</td>
+                <td>صورة الدم الكاملة</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('Complete Blood Count')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Blood Glucose Test</td>
+                <td class="pronunciation">بلاد غلوكوز</td>
+                <td>فحص سكر الدم</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('Blood Glucose Test')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Lipid Profile</td>
+                <td class="pronunciation">ليبيد پروفايل</td>
+                <td>فحص الدهون والكوليسترول</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Lipid Profile')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Liver Function Test (LFT)</td>
+                <td class="pronunciation">إل إف تي</td>
+                <td>فحص وظائف الكبد</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('Liver Function Test')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Kidney Function Test</td>
+                <td class="pronunciation">كيدني فانكشن</td>
+                <td>فحص وظائف الكلى</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('Kidney Function Test')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Urinalysis</td>
+                <td class="pronunciation">يوريناليسيس</td>
+                <td>تحليل البول الشامل</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Urinalysis')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Blood Culture</td>
+                <td class="pronunciation">بلاد كالتشر</td>
+                <td>مزرعة الدم للبكتيريا</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Blood Culture')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Coagulation Test</td>
+                <td class="pronunciation">كواغيوليشن</td>
+                <td>اختبار تخثر وتجلط الدم</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Coagulation Test')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Electrolytes Test</td>
+                <td class="pronunciation">إليكترولايتس</td>
+                <td>فحص الأملاح والمعادن بالدم</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('Electrolytes Test')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Arterial Blood Gas (ABG)</td>
+                <td class="pronunciation">أي بي جي</td>
+                <td>تحليل غازات الدم الشرياني</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('Arterial Blood Gas')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Hemoglobin (Hb)</td>
+                <td class="pronunciation">هيموغلوبين</td>
+                <td>هيموجلوبين الدم</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Hemoglobin')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>White Blood Cells (WBC)</td>
+                <td class="pronunciation">دبليو بي سي</td>
+                <td>كريات الدم البيضاء</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('White Blood Cells')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Red Blood Cells (RBC)</td>
+                <td class="pronunciation">ار بي سي</td>
+                <td>كريات الدم الحمراء</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Red Blood Cells')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Platelets</td>
+                <td class="pronunciation">بليتس</td>
+                <td>الصفائح الدموية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Platelets')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Creatinine</td>
+                <td class="pronunciation">كرياتينين</td>
+                <td>مؤشر وظائف الكلى</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Creatinine')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Urea</td>
+                <td class="pronunciation">يوريا</td>
+                <td>مستوى اليوريا بالدم</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Urea')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Thyroid Test (TSH)</td>
+                <td class="pronunciation">تي إس إتش</td>
+                <td>فحص هرمون الغدة الدرقية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Thyroid Test')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Cardiac Enzymes</td>
+                <td class="pronunciation">كاردياك إنزيمز</td>
+                <td>إنزيمات القلب (لأزمات القلب)</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Cardiac Enzymes')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Pregnancy Test</td>
+                <td class="pronunciation">بريجنانسي تست</td>
+                <td>اختبار الحمل</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Pregnancy Test')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>ESR Test</td>
+                <td class="pronunciation">إي إس آر</td>
+                <td>سرعة ترسب الدم (التهابات)</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('ESR Test')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 9. الحالات الإسعافية والحرجة -->
+        <h3 class="section-title">
+          9. الحالات الإسعافية والحرجة (Emergency & Critical Care)
+        </h3>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>المصطلح الطبي (English)</th>
+                <th>النطق بالعربية</th>
+                <th>المعنى بالعربية</th>
+                <th>نطق صوتي</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Cardiac Arrest</td>
+                <td class="pronunciation">كاردياك أريست</td>
+                <td>توقف القلب المفاجئ</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Cardiac Arrest')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Heart Attack</td>
+                <td class="pronunciation">مايوكارديال إنفاركشن</td>
+                <td>أزمة قلبية حادة</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Heart Attack')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Stroke (CVA)</td>
+                <td class="pronunciation">سكتة دماغية</td>
+                <td>جلطة أو نزيف الدماغ</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Stroke')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Anaphylaxis</td>
+                <td class="pronunciation">أنافيلاكسيس</td>
+                <td>صدمة تحسسية مميتة</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Anaphylaxis')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Shock</td>
+                <td class="pronunciation">شوك</td>
+                <td>صدمة هبوط الدورة الدموية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Shock')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Seizure / Convulsion</td>
+                <td class="pronunciation">سيزور</td>
+                <td>نوبة تشنج / صرع</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Seizure')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Coma</td>
+                <td class="pronunciation">كوما</td>
+                <td>غيبوبة عميقة</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Coma')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Asphyxia</td>
+                <td class="pronunciation">أسفيكسيا</td>
+                <td>اختناق تام</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Asphyxia')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Choking</td>
+                <td class="pronunciation">تشوكينغ</td>
+                <td>شرقة / انسداد مجرى الهواء</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Choking')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Epistaxis</td>
+                <td class="pronunciation">إبيستاكسيس</td>
+                <td>نزيف الأنف (رعاف)</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Epistaxis')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Hypothermia</td>
+                <td class="pronunciation">هايبوثيرميا</td>
+                <td>انخفاض حاد بالحرارة</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Hypothermia')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Hyperthermia</td>
+                <td class="pronunciation">هايبيرثيرميا</td>
+                <td>ارتفاع خطير بالحرارة</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Hyperthermia')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Hypoglycemia</td>
+                <td class="pronunciation">هايبوغليسيميا</td>
+                <td>هبوط سكر الدم الحاد</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Hypoglycemia')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Hyperglycemia</td>
+                <td class="pronunciation">هايبيرغليسيميا</td>
+                <td>ارتفاع السكر الحاد</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Hyperglycemia')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Trauma</td>
+                <td class="pronunciation">تروما</td>
+                <td>إصابة أو حادث رضوض خطير</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Trauma')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Concussion</td>
+                <td class="pronunciation">كونكشن</td>
+                <td>ارتجاج المخ</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Concussion')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Defibrillator</td>
+                <td class="pronunciation">ديفيبريلوتر</td>
+                <td>جهاز الصدمات الكهربائية للقلب</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Defibrillator')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Resuscitation</td>
+                <td class="pronunciation">ريستاسيشن</td>
+                <td>عملية الإنعاش</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Resuscitation')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>First Aid</td>
+                <td class="pronunciation">فيرست إيد</td>
+                <td>الإسعافات الأولية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('First Aid')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Emergency Exit</td>
+                <td class="pronunciation">إيميرجنسي إكزيت</td>
+                <td>مخرج الطوارئ</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Emergency Exit')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 10. إداريات المستشفى وسلامة المرضى -->
+        <h3 class="section-title">
+          10. إداريات وسلامة المرضى (Administration & Safety)
+        </h3>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>المصطلح الطبي (English)</th>
+                <th>النطق بالعربية</th>
+                <th>المعنى بالعربية</th>
+                <th>نطق صوتي</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Patient Safety</td>
+                <td class="pronunciation">بيشنست سايفتي</td>
+                <td>سلامة المريض</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Patient Safety')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Consent Form</td>
+                <td class="pronunciation">كونسنت فورم</td>
+                <td>نموذج الموافقة الطبية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Consent Form')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Confidentiality</td>
+                <td class="pronunciation">كونفيدينشياليتي</td>
+                <td>سرية معلومات المريض</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Confidentiality')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Informed Consent</td>
+                <td class="pronunciation">إنفورمد كونسنت</td>
+                <td>الموافقة المستنيرة</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Informed Consent')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Malpractice</td>
+                <td class="pronunciation">مالبراكتيس</td>
+                <td>الخطأ الطبي المهني</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Malpractice')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Negligence</td>
+                <td class="pronunciation">نيغليجنس</td>
+                <td>الإهمال الطبي</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Negligence')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Incident Report</td>
+                <td class="pronunciation">إنسيدنت ريبورت</td>
+                <td>تقرير الحوادث والوقائع</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Incident Report')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Quality Assurance</td>
+                <td class="pronunciation">كواليتي أشورانس</td>
+                <td>ضمان الجودة الصحية</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('Quality Assurance')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Accreditation</td>
+                <td class="pronunciation">أكريديتاشن</td>
+                <td>الاعتماد المؤسسي للمستشفيات</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Accreditation')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Policy & Procedure</td>
+                <td class="pronunciation">بوليسي أند بروسيجر</td>
+                <td>السياسات والإجراءات</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('Policy and Procedure')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Hand Hygiene</td>
+                <td class="pronunciation">هاند هايجين</td>
+                <td>نظافة وغسيل اليدين</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Hand Hygiene')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Personal Protective Equipment (PPE)</td>
+                <td class="pronunciation">بي بي إي</td>
+                <td>معدات الوقاية الشخصية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('PPE')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Hazardous Material</td>
+                <td class="pronunciation">هازاردوس ماتيريال</td>
+                <td>مواد خطرة وكيميائية</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('Hazardous Material')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Biohazard Waste</td>
+                <td class="pronunciation">بايوهازارد وايرست</td>
+                <td>النفايات الطبية الخطرة</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Biohazard Waste')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Sharps Container</td>
+                <td class="pronunciation">شاربس كونتاينر</td>
+                <td>صندوق التخلص من الإبر الآمن</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Sharps Container')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Patient Identification</td>
+                <td class="pronunciation">بيشنت إي دنتفيكيشن</td>
+                <td>التعريف بهوية المريض</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('Patient Identification')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Fall Precautions</td>
+                <td class="pronunciation">فول بريكوشنز</td>
+                <td>احتياطات الوقاية من السقوط</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Fall Precautions')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Bed Rails</td>
+                <td class="pronunciation">بيد ريلز</td>
+                <td>حواجز سرير المريض الواقية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Bed Rails')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Discharge Instructions</td>
+                <td class="pronunciation">ديشارج إستركشنز</td>
+                <td>تعليمات خروج المريض</td>
+                <td>
+                  <button
+                    class="speak-btn"
+                    onclick="speak('Discharge Instructions')"
+                  >
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td>Home Care</td>
+                <td class="pronunciation">هوم كير</td>
+                <td>الرعاية الصحية المنزلية</td>
+                <td>
+                  <button class="speak-btn" onclick="speak('Home Care')">
+                    🔊 استمع
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>
+        الموسوعة الإكلينيكية الكاملة لتمريض الباطنة والجراحة تصميم : محمد ابو
+        خليل 🩺 2026
+      </p>
+    </footer>
+
+    <!-- سكربت النطق والبحث التفاعلي -->
+    <script>
+      function speak(text) {
+        if ("speechSynthesis" in window) {
+          window.speechSynthesis.cancel();
+          let utterance = new SpeechSynthesisUtterance(text);
+          utterance.lang = "en-US";
+          utterance.rate = 0.9;
+          window.speechSynthesis.speak(utterance);
+        } else {
+          alert("عذراً، متصفحك لا يدعم ميزة النطق الصوتي.");
+        }
+      }
+
+      function searchTable() {
+        let input = document.getElementById("searchInput").value.toLowerCase();
+        let tables = document.querySelectorAll("table");
+
+        tables.forEach((table) => {
+          let rows = table.getElementsByTagName("tr");
+          for (let i = 1; i < rows.length; i++) {
+            let rowText = rows[i].textContent.toLowerCase();
+            if (rowText.includes(input)) {
+              rows[i].style.display = "";
+            } else {
+              rows[i].style.display = "none";
+            }
+          }
+        });
+      }
+    </script>
+  </body>
+</html>
